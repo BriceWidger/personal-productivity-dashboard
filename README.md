@@ -19,6 +19,8 @@ A clean, local-first productivity dashboard built with Next.js, TypeScript, and 
 
 ## Run Locally
 
+Node.js 20.9 or later is required.
+
 ```bash
 npm install
 npm run dev
